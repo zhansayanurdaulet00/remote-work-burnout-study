@@ -115,7 +115,7 @@ The analysis configuration is stored in `config.yaml`. Python dependencies are p
 
 ## Citation
 
-Nurdaulet, Zh., & Kabygali, N. (2026). *The Impact of Remote Work Formats on Employee Emotional Burnout: Focusing on Boundary Blurring and Psychosocial Stressors*. GitHub repository.
+Nurdaulet, Zh.,Kabdygali, N. (2026). *The Impact of Remote Work Formats on Employee Emotional Burnout: Focusing on Boundary Blurring and Psychosocial Stressors*. GitHub repository.
 
 ## License
 
