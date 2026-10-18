@@ -1,6 +1,6 @@
 # The Impact of Remote Work Formats on Employee Emotional Burnout
 
-**Authors:** Nurdaulet Zhansaya, Kabygali Nazerke
+**Authors:** Nurdaulet Zhansaya, Kabdygali Nazerke
 
 **Repository:** https://github.com/zhansayanurdaulet00/remote-work-burnout-study
 
