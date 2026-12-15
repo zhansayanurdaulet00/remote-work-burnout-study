@@ -1,20 +1,28 @@
 
 data:
-  sample_path: "data/sample/sample_data.csv"
+  input_path: "data/raw/burnout_data.csv"
   output_log_path: "outputs/benchmark.log"
 
 variables:
   independent:
-    - "boundary_blurring"
-    - "remote_intensity"
-  dependent: "burnout_score"
-  moderators:
-    - "schedule_autonomy"
-    - "psychological_detachment"
+    - "Werk_buitenwerktijd"
+    - "TP"
+
+  dependent: "Uitputting"
+
+  additional_predictors:
+    - "AUT"
+    - "Mentdist"
+    - "Socnorm"
+
+  group_variable: "Thuiswerk"
+
   controls:
-    - "weekly_hours"
-    - "remote_experience_years"
-    - "age"
+    - "Leeftijd"
+    - "Geslacht"
+    - "Sector"
+    - "Uren_arbeidscontract"
+    - "Opleidingsniveau"
 
 execution:
   alpha: 0.05
