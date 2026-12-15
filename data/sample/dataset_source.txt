@@ -1,31 +1,31 @@
-DATASET INFORMATION
 
-Project Title:
-The Impact of Remote Work Formats on Employee Emotional Burnout: Focusing on Boundary Blurring and Psychosocial Stressors
+Project: Remote Work Burnout Study
 
-Dataset Platform:
-DANS Data Stations
+Dataset name:
+Data social norm, telepressure, autonomy, burnout
 
-Dataset DOI:
-10.17026/DANS-Z9B-7FEJ
+Repository:
+DANS Data Station
 
-Original Dataset URL:
+Dataset URL:
 https://ssh.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/DANS-Z9B-7FEJ
 
-Sample Size:
-229 participants
+Final analytical sample:
+229 observations
 
-Data Type:
+Data type:
 Secondary quantitative survey data
 
-Main Research Areas:
-- Remote work arrangements
-- Work-home boundaries
-- Employee burnout
+Research variables:
+- Work format
+- Emotional exhaustion
+- Mental distance
+- Emotional impairment
+- Cognitive impairment
 - Telepressure
-- Mental detachment
 - Autonomy
 - Social norms
 
 Note:
-The original dataset is used for academic research and statistical analysis. The analysis in this project is based on 229 participants. The earlier 32-participant dataset is not included in these results.
+The original dataset should be accessed from its official repository.
+Raw data are not included here unless redistribution is permitted.
