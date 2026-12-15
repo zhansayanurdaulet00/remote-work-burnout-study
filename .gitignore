@@ -1,23 +1,17 @@
 
-.venv/
-venv/
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
+.venv/
+venv/
+.env
+
 .DS_Store
 Thumbs.db
 
-outputs/*.log
-outputs/*.csv
+*.log
+.pytest_cache/
 
-.env
-*.key
-*.pem
-
-data/raw/
-data/processed/
-models/
-*.pkl
-*.joblib
-*.pt
-*.pth
+# Private or restricted raw datasets
+*.sav
+*.xlsx
