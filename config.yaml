@@ -1,29 +1,19 @@
 
+project:
+  name: "Remote Work Burnout Study"
+  title: "The Impact of Remote Work Formats on Employee Emotional Burnout: Focusing on Boundary Blurring and Psychosocial Stressors"
+
 data:
-  input_path: "data/raw/burnout_data.csv"
-  output_log_path: "outputs/benchmark.log"
+  path: "data/sample/burnout_remote_work.csv"
+  expected_observations: 229
 
-variables:
-  independent:
-    - "Werk_buitenwerktijd"
-    - "TP"
+analysis:
+  significance_level: 0.05
+  correlation_method: "spearman"
+  regression_robust_covariance: "HC3"
+  random_seed: 42
 
-  dependent: "Uitputting"
-
-  additional_predictors:
-    - "AUT"
-    - "Mentdist"
-    - "Socnorm"
-
-  group_variable: "Thuiswerk"
-
-  controls:
-    - "Leeftijd"
-    - "Geslacht"
-    - "Sector"
-    - "Uren_arbeidscontract"
-    - "Opleidingsniveau"
-
-execution:
-  alpha: 0.05
-  save_summary: true
+output:
+  figures: "figures/"
+  tables: "outputs/"
+  paper: "paper/"
