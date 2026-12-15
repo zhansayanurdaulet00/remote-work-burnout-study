@@ -1,9 +1,10 @@
 
-pandas
-numpy
+pandas==2.2.0
+numpy==1.26.3
+scipy
+statsmodels==0.14.1
 matplotlib
 seaborn
-scipy
-statsmodels
-jupyter
+scikit-learn
 openpyxl
+jupyter
