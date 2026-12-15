@@ -1,122 +1,123 @@
-# The Impact of Remote Work Formats on Employee Emotional Burnout
+# The Impact of Remote Work Formats on Employee Emotional Burnout: Focusing on Boundary Blurring and Psychosocial Stressors
 
-**Authors:** Nurdaulet Zhansaya, Kabdygali Nazerke
+## 1. Project Overview
 
-**Repository:** https://github.com/zhansayanurdaulet00/remote-work-burnout-study
+This research examines the relationship between remote work formats and employee emotional burnout. The main focus is on work-home boundary blurring and psychosocial factors that may influence employee well-being.
 
-## Overview
+The study investigates how full-time work from home, part-time work from home, and no work from home are associated with burnout. It also examines the roles of telepressure, mental detachment, autonomy, and social norms.
 
-This project develops a reproducible research pipeline for investigating the relationship between remote work, work-life boundary blurring, and employee emotional burnout.
+## 2. Research Aim
 
-The repository includes configuration files, a small synthetic dataset, and a Python script for validating the input data and generating descriptive statistics.
+The main aim of this study is to investigate the impact of remote work formats on employee emotional burnout, with particular attention to boundary blurring and psychosocial stressors.
 
-## Research Questions
+## 3. Research Objectives
 
-- **RQ1:** To what extent does work-life boundary blurring predict employee emotional exhaustion and burnout?
-- **RQ2:** Do schedule autonomy and psychological detachment moderate the relationship between remote work intensity and employee emotional burnout?
+- To examine the relationship between remote work formats and employee burnout.
+- To compare burnout levels across different work-from-home categories.
+- To investigate the relationship between telepressure and burnout.
+- To examine the role of mental detachment in employee emotional exhaustion.
+- To analyze the relationships between autonomy, social norms, and burnout.
+- To test whether telepressure and mental detachment moderate the relationship between work format and burnout.
 
-## Research Design
+## 4. Dataset
 
-The planned study uses a quantitative, observational, cross-sectional design. The research hypotheses will be evaluated using appropriate regression models when a sufficiently large and documented research dataset is available.
+The study uses a secondary dataset obtained from the DANS Data Stations platform.
 
-The included 10-row synthetic sample is intended only for pipeline testing. It must not be interpreted as empirical evidence.
+**Original dataset:**  
+https://ssh.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/DANS-Z9B-7FEJ
 
-## System Requirements
+**Sample size:** 229 participants.
 
-- Docker, or Python 3.10 with pip.
-- Required Python packages listed in `requirements.txt`.
-- A terminal or command prompt.
+The dataset includes demographic information, work arrangements, telepressure, mental detachment, autonomy, social norms, and burnout-related measurements.
 
-## Directory Structure
+## 5. Research Variables
 
-```text
-remote-work-burnout-study/
-├── data/
-│   └── sample/
-│       └── sample_data.csv
-├── src/
-│   └── main.py
-├── outputs/
-├── tests/
-├── docs/
-├── config.yaml
-├── Dockerfile
-├── environment.yml
-├── requirements.txt
-├── .gitignore
-├── LICENSE
-└── README.md
-```
+### Dependent Variables
+- Uitputting – Emotional Exhaustion
+- BK – Overall Burnout
 
-## Quickstart Guide
+### Independent Variable
+- Work_Format – Work-from-home category
 
-### Option 1: Docker
+### Psychosocial Variables
+- TP – Telepressure
+- Mentdist – Mental Detachment
+- AUT – Autonomy
+- Socnorm – Social Norms
+- Werk_buitenwerktijd – Work outside working hours
 
-Build the container:
+### Additional Burnout Dimensions
+- Emotie – Emotional Impairment
+- Cognitie – Cognitive Impairment
 
-```bash
-docker build -t burnout-study .
-```
+## 6. Methodology
 
-Run the pipeline:
+The following statistical methods are applied:
 
-```bash
-docker run --rm -v "%cd%/outputs:/app/outputs" burnout-study
-```
+1. Descriptive Statistics
+2. Data Preparation and Validation
+3. Cronbach's Alpha Reliability Analysis
+4. Kruskal-Wallis Test
+5. Post-hoc Pairwise Comparisons
+6. Spearman Correlation Analysis
+7. Multiple Linear Regression (OLS)
+8. Moderation Analysis
+9. Multicollinearity Test (VIF)
 
-These commands are intended for Windows Command Prompt. The mounted output directory allows the generated log to remain available after the container exits.
+Heteroscedasticity-robust standard errors (HC3) are used in the OLS regression models.
 
-### Option 2: Local Python
+## 7. Main Results
 
-Install the dependencies:
+The analysis is based on 229 participants.
 
-```bash
-pip install -r requirements.txt
-```
+The work-format distribution is:
+- Full-time work from home: 150 participants
+- Part-time work from home: 67 participants
+- No work from home: 12 participants
 
-Run the pipeline:
+The reliability analysis showed good internal consistency across the examined scales. Cronbach's Alpha values ranged from 0.8254 to 0.9466.
 
-```bash
-python src/main.py
-```
+The Spearman correlation analysis showed positive relationships between telepressure and burnout indicators. Autonomy was negatively associated with burnout indicators.
 
-The script validates the sample data, computes descriptive statistics, and writes a log to `outputs/benchmark.log`.
-## Selected Metrics and Baseline
+The regression analysis indicated that telepressure was positively associated with overall burnout, while autonomy was negatively associated with overall burnout.
 
-### 1. Primary Metrics
+The moderation models did not show statistically significant interaction effects between work format and telepressure or autonomy.
 
-For Research Question 1, the primary metric is the regression coefficient (β) for work–life boundary blurring in the model predicting employee emotional burnout. A positive coefficient would indicate that greater boundary blurring is associated with higher burnout. The analysis will report the coefficient, 95% confidence interval, and p-value, using a significance level of α = 0.05.
+## 8. Repository Structure
 
-For Research Question 2, the primary metrics are the interaction coefficients between remote work intensity and schedule autonomy, and between remote work intensity and psychological detachment. Negative interaction coefficients would support the hypothesis that these factors weaken the relationship between remote work intensity and burnout.
+- `data/` – Dataset source information.
+- `notebooks/` – Python statistical analysis.
+- `results/` – Statistical outputs and tables.
+- `figures/` – Research visualizations.
+- `report/` – Final research report in PDF format.
 
-### 2. Guardrail Metrics
+## 9. Technologies
 
-The study will monitor data quality and statistical reliability using the percentage of missing values, the number of valid observations, multicollinearity diagnostics (VIF), regression assumption checks, and successful execution of the analysis pipeline. These checks help ensure that the results are reliable and reproducible.
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- SciPy
+- Statsmodels
+- Jupyter Notebook
 
-### 3. Baseline
+## 10. Conclusion
 
-For Research Question 1, the baseline model will examine the association between work–life boundary blurring and burnout while controlling for the specified covariates.
+This research provides statistical evidence about the relationships between remote work formats, psychosocial factors, and employee burnout.
 
-For Research Question 2, the baseline model will include remote work intensity, schedule autonomy, psychological detachment, and control variables. An extended model will add interaction terms to test the moderation hypotheses. Model fit will be compared between the baseline and extended models.
+The findings highlight the importance of telepressure, mental detachment, and autonomy when examining employee well-being in different work arrangements.
 
-The 10-row synthetic dataset is used only to test the data-processing pipeline and is not considered an empirical baseline or evidence supporting the hypotheses.
+## 11. Authors
 
-## Planned Statistical Analysis
+Zhansaya Nurdaulet  
+Nazerke Kabygali
 
-| Analysis | Purpose |
-|---|---|
-| H1 regression model | Estimate the association between boundary blurring and burnout |
-| H2 moderation model | Evaluate interactions between remote work intensity, schedule autonomy, and psychological detachment |
-| Diagnostic checks | Assess model assumptions and data quality |
+Narxoz University  
+School of Digital Technologies
 
-## Reproducibility
+## 12. Data Source
 
-The analysis configuration is stored in `config.yaml`. Python dependencies are pinned in `requirements.txt`. The sample dataset supports pipeline verification before the main empirical analysis.
+DANS Data Stations – original research dataset.
 
-## Citation
-
-Nurdaulet, Zh.,Kabdygali, N. (2026). *The Impact of Remote Work Formats on Employee Emotional Burnout: Focusing on Boundary Blurring and Psychosocial Stressors*. GitHub repository.
-
-## License
-
-This project is distributed under the MIT License. See `LICENSE` for details.
+https://ssh.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/DANS-Z9B-7FEJ
