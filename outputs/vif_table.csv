@@ -1,0 +1,7 @@
+﻿,Variable,VIF
+0,"C(Work_Format, Treatment(reference=""Code 1""))[T.Code 2]",1.0555796854548216
+1,"C(Work_Format, Treatment(reference=""Code 1""))[T.Code 3]",1.0431397623362422
+2,Werk_buitenwerktijd,1.0314533016852194
+3,TP,1.3604765101068321
+4,AUT,1.1652953588446209
+5,Socnorm,1.380476225034388
