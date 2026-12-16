@@ -28,4 +28,4 @@ Research variables:
 
 Note:
 The original dataset should be accessed from its official repository.
-Raw data are not included here unless redistribution is permitted.
+Raw data are not included in this GitHub repository unless redistribution is permitted.
