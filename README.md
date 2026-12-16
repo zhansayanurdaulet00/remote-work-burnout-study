@@ -99,7 +99,7 @@ remote-work-burnout-study/
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/remote-work-burnout-study.git
+git clone https://github.com/zhansayanurdaulet00/remote-work-burnout-study.git
 cd remote-work-burnout-study
 ```
 
