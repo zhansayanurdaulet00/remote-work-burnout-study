@@ -6,6 +6,7 @@ import pandas as pd
 def load_dataset(file_path):
     """
     Load the remote work burnout dataset.
+    Supports CSV and Excel files.
     """
     file_path = Path(file_path)
 
@@ -14,10 +15,14 @@ def load_dataset(file_path):
             f"Dataset not found: {file_path}"
         )
 
-    if file_path.suffix.lower() == ".csv":
+    suffix = file_path.suffix.lower()
+
+    if suffix == ".csv":
         df = pd.read_csv(file_path)
-    elif file_path.suffix.lower() in [".xlsx", ".xls"]:
+
+    elif suffix in [".xlsx", ".xls"]:
         df = pd.read_excel(file_path)
+
     else:
         raise ValueError(
             "Unsupported file format. Use CSV or Excel."
@@ -26,9 +31,24 @@ def load_dataset(file_path):
     return df
 
 
+def prepare_dataset(df):
+    """
+    Prepare a copy of the dataset.
+    """
+    df = df.copy()
+
+    # Clean column names
+    df.columns = (
+        df.columns.astype(str).str.strip()
+    )
+
+    return df
+
+
 def inspect_dataset(df):
     """
-    Check dataset dimensions, columns and missing values.
+    Inspect dataset dimensions, columns,
+    missing values and duplicate rows.
     """
     print("Dataset shape:", df.shape)
 
@@ -43,28 +63,7 @@ def inspect_dataset(df):
     return df
 
 
-def prepare_dataset(df):
-    """
-    Prepare a copy of the dataset for further analysis.
-    """
-    df = df.copy()
-
-    df.columns = (
-        df.columns.astype(str).str.strip()
-    )
-
-    return df
-
-
-def main():
-    data_path = Path("data/sample/burnout_remote_work.csv")
-
-    df = load_dataset(data_path)
-    df = prepare_dataset(df)
-    df = inspect_dataset(df)
-
-    print("\nData preprocessing inspection completed.")
-
-
 if __name__ == "__main__":
-    main()
+    print(
+        "Data preprocessing module is ready."
+    )
