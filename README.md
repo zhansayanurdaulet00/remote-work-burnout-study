@@ -100,6 +100,7 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/zhansayanurdaulet00/remote-work-burnout-study.git
+
 cd remote-work-burnout-study
 ```
 
@@ -107,6 +108,7 @@ Create and activate the Conda environment:
 
 ```bash
 conda env create -f environment.yml
+
 conda activate burnout-study
 ```
 
@@ -115,7 +117,6 @@ Alternatively, install dependencies using pip:
 ```bash
 pip install -r requirements.txt
 ```
-
 ## 8. Dataset Preparation
 
 Download the original dataset from the official DANS Data Station repository.
