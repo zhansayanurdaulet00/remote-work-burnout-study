@@ -8,3 +8,4 @@ seaborn
 scikit-learn
 openpyxl
 jupyter
+PyYAML
